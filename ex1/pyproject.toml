@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "matrix"
+version = "0.1.0"
+description = "Matrix data analysis"
+package-mode = false
+authors = ["Hakob"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "*"
+numpy = "2.0"
+matplotlib = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
